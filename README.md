@@ -88,11 +88,7 @@ View available products
 
 View user feedback and ratings
 
-The documented demo admin credentials are:
-
-Username: admin
-Password: admin
-⚠️ For a real deployment, do not use these credentials. Replace them with secure credentials and store passwords securely.
+Create an administrator account locally using Django's management commands. Do not publish default credentials. If the old demo credentials were used beyond a disposable local setup, rotate them before deployment.
 
 🤖 AI Chatbot
 The project includes an AI chatbot powered by ChatterBot.
@@ -175,7 +171,7 @@ The chatbot implementation specifically uses chatbot.py, Django views/URLs, chat
 1. Clone the Repository
 git clone https://github.com/vanampavan/Pre-Owned-Merchandise.git
 cd pre-owned-merchandise
-Replace YOUR-USERNAME and the repository name with your GitHub details.
+
 
 2. Install Python
 Install Python and make sure it is available from the command line:
