@@ -1,4 +1,7 @@
-🛍️ Pre-Owned Merchandise
+# Pre-Owned Merchandise Marketplace
+
+**A Django-based web application for buying and selling pre-owned products.**
+
 A web-based Pre-Owned Merchandise Marketplace built with Python, Django, MySQL, HTML, CSS, JavaScript, and ChatterBot. The application allows users to register, sell pre-owned products, search products, contact sellers, record purchases, and provide feedback and ratings.
 
 It also includes an AI-powered chatbot using ChatterBot to assist users with product inquiries, purchase/order assistance, FAQs, and general support.
