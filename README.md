@@ -173,7 +173,7 @@ The chatbot implementation specifically uses chatbot.py, Django views/URLs, chat
 
 🚀 Installation & Setup
 1. Clone the Repository
-git clone https://github.com/YOUR-USERNAME/pre-owned-merchandise.git
+git clone https://github.com/vanampavan/Pre-Owned-Merchandise.git
 cd pre-owned-merchandise
 Replace YOUR-USERNAME and the repository name with your GitHub details.
 
