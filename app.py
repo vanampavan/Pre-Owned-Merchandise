@@ -1,4 +1,5 @@
 import os, sqlite3, uuid, re
+from contextlib import contextmanager
 from datetime import datetime
 from functools import wraps
 from flask import Flask, request, redirect, url_for, session, flash, render_template_string, send_from_directory, abort, jsonify
@@ -15,10 +16,18 @@ app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY") or __import__("secrets").token_hex(32)
 app.config["MAX_CONTENT_LENGTH"] = 5 * 1024 * 1024
 
+@contextmanager
 def connect():
-    c = sqlite3.connect(DB_PATH, timeout=20)
-    c.row_factory = sqlite3.Row
-    return c
+    conn = sqlite3.connect(DB_PATH, timeout=20)
+    conn.row_factory = sqlite3.Row
+    try:
+        yield conn
+        conn.commit()
+    except Exception:
+        conn.rollback()
+        raise
+    finally:
+        conn.close()
 
 def init_db():
     with connect() as c:
